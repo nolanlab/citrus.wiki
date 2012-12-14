@@ -13,3 +13,7 @@ This synthetic dataset is distributed with the Citrus source package and can be 
 *In the "Group 1 name" input field, change the name from "Group 1" to "Healthy. Change the name of "Group 2" to "Diseased". Note that in the Group Sample selection boxes beneath the Group Name inputs, samples should be automatically assigned to their respective groups based on their file name.
 *Click on the "Clustering Setup" tab and next select the "Red" and "Blue" parameters in the Clustering Parameters 
 *Click on the "Run!" tab, select the Radio Button Option "Quit GUI and run Citrus in R" and then check the "Check to run Citrus" checkbox.
+<br/>
+At this point, the GUI window should turn grey (to indicate that it has exited) and you should see the Citrus analysis running in your R window. 
+<br/><br/>
+After Citrus finishes running, a citrusOutput directory will be created synthetic data directory and all analysis output can be found there. 
