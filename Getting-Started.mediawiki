@@ -1,0 +1,18 @@
+Citrus is distributed as an R package. A [http://www.rstudio.com/shiny/ shiny]-based web GUI  may be used to configure and run Citrus.
+==Prerequisites==
+*Version 2.15 or later of [http://www.r-project.org/ R]. The 64-bit version of the program is recommended.
+==Getting Started With the Citrus R Package==
+''This process will get streamlined when the package gets submitted to cran.''
+
+1. [https://github.com/nolanlab/citrus/archive/master.zip Download], unzip, and install the latest version of citrus.
+ CommandPrompt> R CMD INSTALL citrus_master
+2. Start R and install packages necessary to run the GUI
+ R> install.packages("shiny")
+ R> install.packages("brew") 
+3. Load the citrus library
+ R> library("citrus")
+4. Start the citrus GUI
+ R> citrus.launchUI()
+
+==Examples==
+See the [[Examples]] page for more details.
