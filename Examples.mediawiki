@@ -1,0 +1,15 @@
+===Identification of populations whose abundance differs between healthy and diseased patients===
+This example demonstrates how to use Citrus to identify populations of cells whose abundance differs between healthy and diseased patients in a synthetic, 2-dimensional dataset. Many more details to come but for now, just the minimal instructions. 
+<br/><br/>
+This synthetic dataset is distributed with the Citrus source package and can be found in:
+ citrus-master/data/syntheticData/example1/
+
+====Analysis Instructions====
+*Start the R GUI, load the citrus package, and launch the citrus GUI.
+ R> library("citrus")
+ R> citrus.launchUI()
+*In the file selection dialog box that appears, select a single FCS file in example1 synthetic data directory and click "Open."
+*A Citrus configuration GUI should automatically load in your web browser. 
+*In the "Group 1 name" input field, change the name from "Group 1" to "Healthy. Change the name of "Group 2" to "Diseased". Note that in the Group Sample selection boxes beneath the Group Name inputs, samples should be automatically assigned to their respective groups based on their file name.
+*Click on the "Clustering Setup" tab and next select the "Red" and "Blue" parameters in the Clustering Parameters 
+*Click on the "Run!" tab, select the Radio Button Option "Quit GUI and run Citrus in R" and then check the "Check to run Citrus" checkbox.
