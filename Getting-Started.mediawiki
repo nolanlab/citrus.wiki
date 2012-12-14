@@ -13,6 +13,3 @@ Citrus is distributed as an R package. A [http://www.rstudio.com/shiny/ shiny]-b
  R> library("citrus")
 4. Start the citrus GUI
  R> citrus.launchUI()
-
-==Examples==
-See the [[Examples]] page for more details.
