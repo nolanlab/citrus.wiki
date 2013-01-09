@@ -5,14 +5,18 @@ This synthetic dataset is distributed with the Citrus source package and can be 
  citrus-master/extdata/example1/
 
 ====Analysis Instructions====
-*Start the R GUI, load the citrus package, and launch the citrus GUI.
+1. Start the R GUI, load the citrus package, and launch the citrus GUI.
  R> library("citrus")
  R> citrus.launchUI()
-*In the file selection dialog box that appears, select a single FCS file in example1 synthetic data directory and click "Open."
-*A Citrus configuration GUI should automatically load in your web browser. 
-*In the "Group 1 name" input field, change the name from "Group 1" to "Healthy. Change the name of "Group 2" to "Diseased". Note that in the Group Sample selection boxes beneath the Group Name inputs, samples should be automatically assigned to their respective groups based on their file name.
-*Click on the "Clustering Setup" tab and next select the "Red" and "Blue" parameters in the Clustering Parameters 
-*Click on the "Run!" tab, select the Radio Button Option "Quit GUI and run Citrus in R" and then check the "Check to run Citrus" checkbox.
+2. In the file selection dialog box that appears, select a single FCS file in example1 synthetic data directory and click "Open."
+
+3. A Citrus configuration GUI should automatically load in your web browser. 
+
+4. In the "Group 1 name" input field, change the name from "Group 1" to "Healthy. Change the name of "Group 2" to "Diseased". Note that in the Group Sample selection boxes beneath the Group Name inputs, samples should be automatically assigned to their respective groups based on their file name.
+
+5. Click on the "Clustering Setup" tab and next select the "Red" and "Blue" parameters in the Clustering Parameters.
+
+6. Click on the "Run!" tab, select the Radio Button Option "Quit GUI and run Citrus in R" and then check the "Check to run Citrus" checkbox.
 <br/>
 At this point, the GUI window should turn grey (to indicate that it has exited) and you should see the Citrus analysis running in your R window. 
 <br/><br/>
