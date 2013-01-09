@@ -2,7 +2,7 @@
 This example demonstrates how to use Citrus to identify populations of cells whose abundance differs between healthy and diseased patients in a synthetic, 2-dimensional dataset. Many more details to come but for now, just the minimal instructions. 
 <br/><br/>
 This synthetic dataset is distributed with the Citrus source package and can be found in:
- citrus-master/extdata/example1/
+ citrus-master/inst/extdata/example1/
 
 ====Analysis Instructions====
 1. Start the R GUI, load the citrus package, and launch the citrus GUI.
