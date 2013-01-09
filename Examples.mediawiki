@@ -1,5 +1,15 @@
 ===Identification of populations whose abundance differs between healthy and diseased patients===
-This example demonstrates how to use Citrus to identify populations of cells whose abundance differs between healthy and diseased patients in a synthetic, 2-dimensional dataset. Many more details to come but for now, just the minimal instructions. 
+This example demonstrates how to use Citrus to identify populations of cells whose abundance differs between healthy and diseased patients in a synthetic, 2-dimensional dataset. In this synthetic dataset there are two lineage markers (Red & Blue) that enable resolution of 3 populations: Red-/Blue-, Red+/Blue-, & Red+,Blue+.
+<br/><br/>
+In this example, healthy patients have high abundances of the Red+/Blue- population and low abundances of the Red+/Blue+ population. 
+
+[[/imgs/example1/healthy.png]]
+
+In turn, diseased patients have high abundances of the Red+/Blue+ population and low abundances of the Red+/Blue- population. 
+
+[[/imgs/example1/diseased.png]]
+
+We now use Citrus to analyze a cohort of 10 healthy and 10 diseased patients in order to identify both the populations (R+/B- & R+/B+) and behaviors (varying abundances) that differ between the healthy and diseased patients.
 <br/><br/>
 This synthetic dataset is distributed with the Citrus source package and can be found in:
  citrus-master/inst/extdata/example1/
@@ -43,6 +53,6 @@ At this point, the GUI window should turn grey (you may close this window) and y
 
 [[/imgs/example1/pamr_features.png]]
 
-Furthermore, by looking at the densities of clustering markers in clusters 19994 and 19993, we find that they correspond to our two clusters that we know to differ between healthy and diseased patients.
+Furthermore, by looking at the densities of clustering markers in clusters 19994 and 19993, we find that they correspond to our two clusters that we know to differ between healthy and diseased patients (R+/B- and R+/B+ respectively).
 
 [[/imgs/example1/pamr_clusters.png]]
