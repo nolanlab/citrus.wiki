@@ -1,4 +1,6 @@
+===Synthetic Data Examples===
 *[[Synthetic Example 1]]: Populations with differing abundance between healthy and diseased patients
 *[[Synthetic Example 2]]: Populations with higher levels of functional markers in diseased patients vs a healthy control
 *[[Synthetic Example 3]]: Populations in diseased patients that show activation of a functional marker in response to an experimental stimuli
-*[[PBMC Example 1 | Mass Cytometry Example 1]]: Identification of PBMC cell-types that respond to BCR-crosslinking. 
+===Real Data Examples===
+*[[PBMC Example 1]]: Identification of PBMC cell-types that respond to BCR-crosslinking. 
