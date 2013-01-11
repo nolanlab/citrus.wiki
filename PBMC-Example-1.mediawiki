@@ -1,0 +1,13 @@
+Download Reference files and BCR from Cytobank: https://www.cytobank.org/cytobank/experiments/15713/download_files
+
+Start R and launch Citrus interface
+ library("citrus")
+ citrus.launchUI()
+
+Select single file from directory where experiment data resides
+
+In Sample Group Setup tab, change name of Group 1 to "Reference" and Group 2 to "BCR-XL"
+
+Verify files are assigned correctly in summary panel on left
+
+In clustering setup tab, set "Events sampled per file" to 5,000. For clustering parameters, select all CD markers, plus IgM. For transform markers, select all. 

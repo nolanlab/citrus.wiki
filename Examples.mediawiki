@@ -1,48 +1,6 @@
-===Identification of populations whose abundance differs between healthy and diseased patients===
-This example demonstrates how to use Citrus to identify populations of cells whose abundance differs between healthy and diseased patients in a synthetic, 2-dimensional dataset. Many more details to come but for now, just the minimal instructions. 
-<br/><br/>
-This synthetic dataset is distributed with the Citrus source package and can be found in:
- citrus-master/inst/extdata/example1/
-
-====Analysis Instructions====
-1. Start the R GUI, load the citrus package, and launch the citrus GUI.
- R> library("citrus")
- R> citrus.launchUI()
-
-2. In the file selection dialog box that appears, select a single FCS file in example1 synthetic data directory and click "Open."
-
-[[/imgs/example1/fileSelection.png]]
-
-
-3. A Citrus configuration GUI should automatically load in your web browser. 
-
-[[/imgs/example1/citrusUI.png]]
-
-
-4. In the "Group 1 name" input field, change the name from "Group 1" to "Healthy. Change the name of "Group 2" to "Diseased". Note that in the Group Sample selection boxes beneath the Group Name inputs, samples should be automatically assigned to their respective groups based on their file name. Additionally, in the summary panel on the left, the assignments of each file to each group should be visible.
-
-[[/imgs/example1/groupAssign.png]]
-
-
-5. Click on the "Clustering Setup" tab and next select the "Red" and "Blue" parameters in the Clustering Parameters.
-
-[[/imgs/example1/clusteringSetup.png]]
-
-
-6. Click on the "Cluster Characterization tab. In this circumstance, prior knowledge allows us to assume that interesting clusters will be a minimum of 10% of the aggregate data size. Thus, we set the minimum cluster size slider to 10. 
-
-[[/imgs/example1/clusterCharacterization.png]]
-
-
-7. Click on the "Run!" tab, select the Radio Button Option "Quit GUI and run Citrus in R" and then check the "Check to run Citrus" checkbox.
-
-[[/imgs/example1/run.png]]
-
-
-At this point, the GUI window should turn grey (you may close this window) and you should see the Citrus analysis running in R. After Citrus finishes running, a citrusOutput directory will be created in the same directory as the source data. Looking at the 1se features and clusters identified by the pamr analysis, we see that the densities of clusters 19994 and 19993 are the best predictors of healthy and diseased samples. 
-
-[[/imgs/example1/pamr_features.png]]
-
-Furthermore, by looking at the densities of clustering markers in clusters 19994 and 19993, we find that they correspond to our two clusters that we know to differ between healthy and diseased patients.
-
-[[/imgs/example1/pamr_clusters.png]]
+===Synthetic Data Examples===
+*[[Synthetic Example 1]]: Populations with differing abundance between healthy and diseased patients
+*[[Synthetic Example 2]]: Populations with higher levels of functional markers in diseased patients vs a healthy control
+*[[Synthetic Example 3]]: Populations in diseased patients that show activation of a functional marker in response to an experimental stimuli
+===Real Data Examples===
+*[[PBMC Example 1]]: Identification of PBMC cell-types that respond to BCR-crosslinking. 
