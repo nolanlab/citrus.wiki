@@ -2,23 +2,48 @@ In the 2012 paper [http://www.nature.com/nbt/journal/v30/n9/full/nbt.2317.html M
 
 ===Analysis Instructions===
 1) Data from the paper is available at [https://www.cytobank.org/cytobank/experiments/15713/download_files cytobank.org]. Download, "Reference" and "BCR-XL" samples for each of the 8 patients and save them to a local directory on your computer. They should be named:
+* PBMC8_30min_patient1_BCR-XL.fcs
+* PBMC8_30min_patient1_Reference.fcs
+* PBMC8_30min_patient2_BCR-XL.fcs
+* PBMC8_30min_patient2_Reference.fcs
+* PBMC8_30min_patient3_BCR-XL.fcs
+* PBMC8_30min_patient3_Reference.fcs
+* PBMC8_30min_patient4_BCR-XL.fcs
+* PBMC8_30min_patient4_Reference.fcs
+* PBMC8_30min_patient5_BCR-XL.fcs
+* PBMC8_30min_patient5_Reference.fcs
+* PBMC8_30min_patient6_BCR-XL.fcs
+* PBMC8_30min_patient6_Reference.fcs
+* PBMC8_30min_patient7_BCR-XL.fcs
+* PBMC8_30min_patient7_Reference.fcs
+* PBMC8_30min_patient8_BCR-XL.fcs
+* PBMC8_30min_patient8_Reference.fcs
+[[imgs/pbmc_example/downloadFromCytobank.png]]
+<br/><br/>
 
-Download Reference files and BCR from Cytobank: 
-
-Start R and launch Citrus interface
+2) Start the R GUI and launch Citrus interface
  library("citrus")
  citrus.launchUI()
+<br/>
+3) Select single file from directory where experiment data resides.
+[[imgs/pbmc_example/fileSelect.png]]
+<br/><br/>
 
-Select single file from directory where experiment data resides
+4) In Sample Group Setup tab, change name of Group 1 to "Reference" and Group 2 to "BCR-XL".<br/>
+Verify files are assigned correctly in summary panel on left.<br/><br/>
+[[imgs/pbmc_example/groupSetup.png]]
 
-In Sample Group Setup tab, change name of Group 1 to "Reference" and Group 2 to "BCR-XL"
+<br/><br/>
+5) In clustering setup tab, set "Events sampled per file" to 5,000. For clustering parameters, select all CD markers, plus IgM and HLA-DR. For transform markers, select all markers except Time and Cell Length. 
+[[imgs/pbmc_example/clusteringSetup.png]]
 
-Verify files are assigned correctly in summary panel on left
+<br/><br/>
+6) In clustering characterization tab, under Calculated Cluster Features, uncheck densities and check cluster medians. In the cluster median parameters select box, select all phosphoproteins (all markers starting with lowercase p).
+[[imgs/pbmc_example/clusterCharacterization.png]]
 
-In clustering setup tab, set "Events sampled per file" to 5,000. For clustering parameters, select all CD markers, plus IgM and HLA-DR. For transform markers, select all. 
+7) In classification setup tab, set cross-validation folds to 4.
+[[imgs/pbmc_example/classificationSetup.png]]
 
-In clustering characterization tab, under Calculated Cluster Features, uncheck densities, check cluster medians, and under cluster median parameters, select all phosphoproteins (all markers starting with lowercase p).
 
-In classification setup tab, set cross-validation folds to 4.
-
-In run tab, select "Quit UI and run Citrus in R" and check the "Run Citrus" checkbox.
+8) In run tab, select "Quit UI and run Citrus in R" and check the "Run Citrus" checkbox.
+[[imgs/pbmc_example/runSetup.png]]
