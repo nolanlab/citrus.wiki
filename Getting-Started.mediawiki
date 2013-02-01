@@ -4,12 +4,18 @@ Citrus is distributed as an R package. A [http://www.rstudio.com/shiny/ shiny]-b
 ==Getting Started With the Citrus R Package==
 ''This process will get streamlined when the package gets submitted to cran.''
 
-1. [https://github.com/nolanlab/citrus/archive/master.zip Download], unzip, and install the latest version of citrus.
- CommandPrompt> R CMD INSTALL citrus_master
-2. Start R and install packages necessary to run the GUI
+1. Start R and install citrus dependencies
+ R> install.packages("Rclusterpp")
+ R> install.packages("glmnet") 
+ R> install.packages("pamr") 
  R> install.packages("shiny")
+ R> install.packages("ggplot2")
  R> install.packages("brew") 
-3. Load the citrus library
+ R> source("http://bioconductor.org/biocLite.R")
+ R> biocLite("flowCore")
+2. In a terminal, [https://github.com/nolanlab/citrus/archive/master.zip Download], unzip, and install the latest version of Citrus.
+ CommandPrompt> R CMD INSTALL citrus_master
+3. Start R again and load the Citrus package
  R> library("citrus")
 4. Start the citrus GUI
  R> citrus.launchUI()

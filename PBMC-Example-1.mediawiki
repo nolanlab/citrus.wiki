@@ -1,4 +1,9 @@
-Download Reference files and BCR from Cytobank: https://www.cytobank.org/cytobank/experiments/15713/download_files
+In the 2012 paper [http://www.nature.com/nbt/journal/v30/n9/full/nbt.2317.html Multiplexed mass cytometry profiling of cellular states perturbed by small-molecule regulators], Bodenmiller et al. used mass cytometry to measure PBMC's from 8 different patients after 11 different stimulation conditions as well as an unstimulated "Reference" state. In this example, we use Citrus to automatically identify cell types that respond to one of those stimulations, BCR-crosslinking.
+
+===Analysis Instructions===
+1) Data from the paper is available at [https://www.cytobank.org/cytobank/experiments/15713/download_files cytobank.org]. Download, "Reference" and "BCR-XL" samples for each of the 8 patients and save them to a local directory on your computer. They should be named:
+
+Download Reference files and BCR from Cytobank: 
 
 Start R and launch Citrus interface
  library("citrus")
@@ -10,4 +15,10 @@ In Sample Group Setup tab, change name of Group 1 to "Reference" and Group 2 to 
 
 Verify files are assigned correctly in summary panel on left
 
-In clustering setup tab, set "Events sampled per file" to 5,000. For clustering parameters, select all CD markers, plus IgM. For transform markers, select all. 
+In clustering setup tab, set "Events sampled per file" to 5,000. For clustering parameters, select all CD markers, plus IgM and HLA-DR. For transform markers, select all. 
+
+In clustering characterization tab, under Calculated Cluster Features, uncheck densities, check cluster medians, and under cluster median parameters, select all phosphoproteins (all markers starting with lowercase p).
+
+In classification setup tab, set cross-validation folds to 4.
+
+In run tab, select "Quit UI and run Citrus in R" and check the "Run Citrus" checkbox.
