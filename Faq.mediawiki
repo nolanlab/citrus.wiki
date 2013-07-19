@@ -7,3 +7,8 @@ There appear to be bugs relating to OpenMP code compiled on Mac OS X using the d
 ** List available versions of gcc<br/><code>port select --list gcc</code>
 ** Activate gcc47<br/><code>sudo port select --set gcc mp-gcc47</code>
 ** Confirm gcc47 is active<br/><code>g++ -v</code>
+* Tell R to use version 4.7 of g++
+** Edit the R config file /Library/Frameworks/R.framework/Resources/etc/Makeconf
+** Comment out the line:<br/><code>CC = llvm-gcc-4.2 -arch x86_64 -std=gnu99</code><br/>and add the new line:<br/><code>CC = gcc -arch x86_64 -std=gnu99</code>
+** Comment out the line:<br/><code>CXX = llvm-g++-4.2 -arch x86_64</code><br/>and add the new line:<br/><code>CXX = g++ -arch x86_64</code>
+** Confirm that the R is using the new CC and CXX arguments with the command:<br/><code>R CMD config CXX</code>
