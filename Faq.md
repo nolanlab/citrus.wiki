@@ -1,0 +1,2 @@
+### Citrus crashes when analysis is running on Mac OS X
+There appear to be bugs relating to OpenMP code compiled on Mac OS X using the default g++ version 4.2 compiler supplied with XCode. This affects the multithreaded clustering performed by the Rclusterpp package and the multithreaded nearest-neighbor mapping code in the Citrus package. A workaround for this bug is possible by re-compiling the Rclusterpp and Citrus packages using a newer version of g++ (g++ 4.7 or later) that appears to have fixed the problems compiling OpenMP code on Mac OS X.
