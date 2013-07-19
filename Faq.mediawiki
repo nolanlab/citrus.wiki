@@ -12,3 +12,9 @@ There appear to be bugs relating to OpenMP code compiled on Mac OS X using the d
 ** Comment out the line:<br/><code>CC = llvm-gcc-4.2 -arch x86_64 -std=gnu99</code><br/>and add the new line:<br/><code>CC = gcc -arch x86_64 -std=gnu99</code>
 ** Comment out the line:<br/><code>CXX = llvm-g++-4.2 -arch x86_64</code><br/>and add the new line:<br/><code>CXX = g++ -arch x86_64</code>
 ** Confirm that the R is using the new CC and CXX arguments with the command:<br/><code>R CMD config CXX</code>
+* Re-compile and install the Rclusterpp and Citrus packages using the new compiler:
+**<code>R CMD INSTALL Rclusterpp</code>
+**<code>R CMD INSTALL citrus</code>
+* Revert back to default system complier
+** Change lines in R Makeconf file back to original values
+** Deactivate MacPorts version of gcc47<br/><code>sudo port select --set gcc none</code>
