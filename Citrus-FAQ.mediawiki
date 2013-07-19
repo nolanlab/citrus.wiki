@@ -16,5 +16,5 @@ There are known problems when running OpenMP code compiled on Mac OS X using the
 **<code>R CMD INSTALL Rclusterpp</code>
 **<code>R CMD INSTALL citrus</code>
 * Revert back to default system complier
-** Change lines in R Makeconf file back to original values
+** Change the CC and CXX lines in R Makeconf file back to original values
 ** Deactivate MacPorts version of gcc47<br/><code>sudo port select --set gcc none</code>
