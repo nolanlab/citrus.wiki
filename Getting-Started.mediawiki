@@ -8,6 +8,7 @@ Citrus is distributed as an R package. A [http://www.rstudio.com/shiny/ shiny]-b
  R> install.packages("glmnet") 
  R> install.packages("pamr") 
  R> install.packages("ggplot2")
+ R> install.packages("survival")
  R> source("http://bioconductor.org/biocLite.R")
  R> biocLite("flowCore")
 2. Install optional packages
