@@ -1,21 +1,22 @@
 Citrus is distributed as an R package. A [http://www.rstudio.com/shiny/ shiny]-based web GUI  may be used to configure and run Citrus.
 ==Prerequisites==
-*Version 2.15 or later of [http://www.r-project.org/ R]. The 64-bit version of the program is recommended.
+* Version 2.15 or later of [http://www.r-project.org/ R]. The 64-bit version of the program is recommended.
+* If installing from source (which you're probably doing if you're reading this page), you'll need an installed compiler. For Mac OS X, [https://developer.apple.com/xcode/ XCode 4] should work although there are problems with multithreaded operations crashing as noted [[Citrus-FAQ|here]].
 ==Getting Started With the Citrus R Package==
 ''This process will get streamlined when the package gets submitted to cran.''
 
-1. Start R and install citrus dependencies. 
+# Start R and install citrus dependencies. 
  R> install.packages("glmnet") 
  R> install.packages("pamr") 
  R> install.packages("ggplot2")
  R> install.packages("survival")
  R> source("http://bioconductor.org/biocLite.R")
  R> biocLite("flowCore")
-2. Install optional packages
+# Install optional packages
  R> install.packages("shiny") # For GUI
  R> install.packages("brew")  # For GUI
  R> install.packages('emd',,'http://www.rforge.net/') # For EMD Features
-3. Install devtools package for R and use it to directly install additional necessary packages
+# Install devtools package for R and use it to directly install additional necessary packages
  R> install.packages("devtools')
  R> library("devtools")
  R> install_github('Rclusterpp',username='nolanlab')
