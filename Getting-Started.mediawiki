@@ -17,7 +17,7 @@ Citrus is distributed as an R package. A [http://www.rstudio.com/shiny/ shiny]-b
  R> install.packages("brew")  # For GUI
  R> install.packages('emd',,'http://www.rforge.net/') # For EMD Features
 # Install devtools package for R and use it to directly install additional necessary packages
- R> install.packages("devtools')
+ R> install.packages("devtools")
  R> library("devtools")
  R> install_github('Rclusterpp',username='nolanlab')
  R> install_github('citrus',username='nolanlab',auth_user='YOUR_GITHUB_USERNAME',password='YOUR_PASSWORD')
