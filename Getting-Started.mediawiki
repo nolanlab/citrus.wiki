@@ -8,24 +8,27 @@ Citrus is distributed as an R package. A [http://www.rstudio.com/shiny/ shiny]-b
 ==Getting Started With the Citrus R Package==
 ''This process will get streamlined when the package gets submitted to cran.''
 
-# Start R and install citrus dependencies. 
+1. Start R and install citrus dependencies. 
  R> install.packages("glmnet") 
  R> install.packages("pamr") 
  R> install.packages("ggplot2")
  R> install.packages("survival")
  R> source("http://bioconductor.org/biocLite.R")
  R> biocLite("flowCore")
-# Install optional packages
+2. Install optional packages
  R> install.packages("shiny") # For GUI
  R> install.packages("brew")  # For GUI
  R> install.packages('emd',,'http://www.rforge.net/') # For EMD Features
-# Install devtools package for R and use it to directly install additional necessary packages
+If the above fails to install EMD, you  can attempt to install it from source using the devtools package: 
+ R> library("devtools")
+ R> install_url("http://www.rforge.net/emd/snapshot/emdist_0.3-1.tar.gz")
+
+3. Install devtools package for R and use it to directly install additional necessary packages
  R> install.packages("devtools")
  R> library("devtools")
  R> install_github('Rclusterpp',username='nolanlab')
  R> install_github('citrus',username='nolanlab',auth_user='YOUR_GITHUB_USERNAME',password='YOUR_PASSWORD')
-
-3. Load the Citrus package
+4. Load the Citrus package
  R> library("citrus")
-4. Start the citrus GUI
+5. Start the citrus GUI
  R> citrus.launchUI()
