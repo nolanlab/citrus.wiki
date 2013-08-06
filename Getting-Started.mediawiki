@@ -24,6 +24,7 @@ Citrus is distributed as an R package. A [http://www.rstudio.com/shiny/ shiny]-b
  R> install.packages("brew")  # For GUI
  R> install.packages('emd',,'http://www.rforge.net/') # For EMD Features
 If the above fails to install EMD, you  can attempt to install it from source using the devtools package: 
+ R> install.packages("devtools")
  R> library("devtools")
  R> install_url("http://www.rforge.net/emd/snapshot/emdist_0.3-1.tar.gz")
 
