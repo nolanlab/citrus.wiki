@@ -19,6 +19,8 @@ Citrus is distributed as an R package. A [http://www.rstudio.com/shiny/ shiny]-b
  R> install.packages("survival")
  R> source("http://bioconductor.org/biocLite.R")
  R> biocLite("flowCore")
+ R> biocLite("impute")
+ R> install.packages("samr")
 2. Install optional packages
  R> install.packages("shiny") # For GUI
  R> install.packages("brew")  # For GUI
