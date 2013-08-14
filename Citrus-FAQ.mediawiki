@@ -13,8 +13,9 @@ There are known problems when running OpenMP code compiled on Mac OS X using the
 ** Comment out the line:<br/><code>CXX = llvm-g++-4.2 -arch x86_64</code><br/>and add the new line:<br/><code>CXX = g++ -arch x86_64</code>
 ** Confirm that the R is using the new CC and CXX arguments with the command:<br/><code>R CMD config CXX</code>
 * Re-compile and install the Rclusterpp and Citrus packages using the new compiler:
-**<code>R CMD INSTALL Rclusterpp</code>
-**<code>R CMD INSTALL citrus</code>
+ R> library("devtools")
+ R> install_github('Rclusterpp',username='nolanlab')
+ R> install_github('citrus',username='nolanlab',auth_user='YOUR_GITHUB_USERNAME',password='YOUR_PASSWORD')
 * Revert back to default system complier
 ** Change the CC and CXX lines in R Makeconf file back to original values
 ** Deactivate MacPorts version of gcc47<br/><code>sudo port select --set gcc none</code>
