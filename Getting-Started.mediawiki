@@ -2,7 +2,7 @@ Citrus is distributed as an R package. A [http://www.rstudio.com/shiny/ shiny]-b
 ==Prerequisites==
 * Version 2.15 or later of [http://www.r-project.org/ R]. The 64-bit version of the program is recommended.
 * If installing from source (which you're probably doing if you're reading this page), you'll need a compiler installed. 
-** For Mac OS X, [https://developer.apple.com/xcode/ XCode 4] should work although there are problems with multithreaded operations crashing as noted [[Citrus-FAQ|here]]. Command line compile tools are required but not installed by default. To install them after installing XCode:
+** For Mac OS X, [https://developer.apple.com/xcode/ XCode] should work although there are problems with multithreaded operations crashing as noted [[Citrus-FAQ|here]]. Command line compile tools are required but not installed by default. To install them after installing XCode:
 *** Launch XCode.
 *** Choose "Preferences..." under the "XCode" Menu.
 *** Select the "Downloads" section and then click on the "Components" bar.
