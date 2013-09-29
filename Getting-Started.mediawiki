@@ -34,7 +34,7 @@ If the above fails to install EMD, you  can attempt to install it from source us
  R> install.packages("devtools")
  R> library("devtools")
  R> install_github('Rclusterpp',username='nolanlab')
- R> install_github('citrus',username='nolanlab',auth_user='YOUR_GITHUB_USERNAME',password='YOUR_PASSWORD')
+ R> install_github('citrus',username='nolanlab')
 4. Load the Citrus package
  R> library("citrus")
 5. Start the citrus GUI
