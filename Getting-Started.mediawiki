@@ -32,7 +32,7 @@ If the above fails to install EMD, you  can attempt to install it from source us
 Users of XCode 5 must tell R what the new default compiler is. This can be done by specifying the 'CXX' variable in the ~/.R/Makevars file. To tell R to use the default compiler (LLVM3.3) supplied with Xcode, open a terminal and run the command:
  shell> mkdir ~/.R
  shell> echo "CXX=c++ -arch x86_64" >> ~/.R/Makevars
-Now you can start R and use the devtools package to install the citrus package.
+Next, start R and use the devtools package to install the citrus package.
  R> install.packages("devtools")
  R> library("devtools")
  R> install_github('Rclusterpp',username='nolanlab')
@@ -41,3 +41,26 @@ Now you can load the Citrus package and start the GUI
  R> library("citrus")
  R> citrus.launchUI()
 Note that the compilers (LLVM+clang) supplied with Xcode5 do not support OpenMP and thus, you will not be able to take advantage of the multithreaded performance of Rclusterpp. To compile Rclusterpp with OpenMP / Multithreading support, see the section below.
+===Citrus Installation using MacPorts and g++4.8 (With OpenMP Support)===
+To enable Citrus (and required package Rclusterpp) to take advantage of OpenMP multithreaded support, we must first install a compiler that supports OpenMP. To do this:<br/><br/>
+Download and install [http://www.macports.org MacPorts]<br/><br/>
+Open a terminal and from the command line, install gcc version 4.8:
+ shell> sudo port install gcc48
+List available versions of gcc:
+ shell> port select --list gcc
+Activate gcc48:
+ shell> sudo port select --set gcc mp-gcc48
+Confirm gcc48 is active:
+ shell> g++ -v
+Now tell R to use our newly installed version of g++. Open a terminal and run the command:
+ shell> mkdir ~/.R
+ shell> echo "CXX=g++-mp-4.8 -arch x86_64" >> ~/.R/Makevars
+Start R and use the devtools package to install citrus and Rclusterpp.
+ R> library("devtools")
+ R> install_github('Rclusterpp',username='nolanlab')
+ R> install_github('citrus',username='nolanlab')
+Now you can load the Citrus package and start the GUI
+ R> library("citrus")
+ R> citrus.launchUI()
+To deactivate this version of GCC, comment out the CXX line in your ~/.R/Makevars file and de-activate the g++ MacPorts installation:
+ sudo port select --set gcc none
