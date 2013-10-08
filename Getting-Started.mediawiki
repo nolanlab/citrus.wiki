@@ -1,18 +1,16 @@
 Citrus is distributed as an R package. A [http://www.rstudio.com/shiny/ shiny]-based web GUI  may be used to configure and run Citrus.
-==Prerequisites==
+==Software Prerequisites==
 * Version 2.15 or later of [http://www.r-project.org/ R]. The 64-bit version of the program is recommended.
 * If installing from source (which you're probably doing if you're reading this page), you'll need a compiler installed. 
-** For Mac OS X, [https://developer.apple.com/xcode/ XCode] should work although there are problems with multithreaded operations crashing as noted [[Citrus-FAQ|here]]. Command line compile tools are required but not installed by default. To install them after installing XCode:
+** For Mac OS X, [https://developer.apple.com/xcode/ XCode] should work although there are some incompatibilities between the newly-released Xcode 5 and the pre-compiled version of R 3.0.x supplied by CRAN. In order to use the compiler supplied by any version of XCode, the command line compile tools must also be installed . To install them after installing XCode:
 *** Launch XCode.
 *** Choose "Preferences..." under the "XCode" Menu.
 *** Select the "Downloads" section and then click on the "Components" bar.
 *** Click the "Install" button for the Command Line Tools option.
 ** Linux users will most likely already have a complier installed. 
 ** Windows users will need to install the [http://cran.r-project.org/bin/windows/Rtools/ Rtools package].
-==Getting Started With the Citrus R Package==
-''This process will get streamlined when the package gets submitted to cran.''
-
-1. Start R and install citrus dependencies. 
+==Citrus Package Prerequisites Installation==
+First, start R and install packages required by citrus.
  R> install.packages("glmnet") 
  R> install.packages("pamr") 
  R> install.packages("ggplot2")
@@ -21,7 +19,7 @@ Citrus is distributed as an R package. A [http://www.rstudio.com/shiny/ shiny]-b
  R> biocLite("flowCore")
  R> biocLite("impute")
  R> install.packages("samr")
-2. Install optional packages
+You may also install optional packages that enable additional features or the web gui.
  R> install.packages("shiny") # For GUI
  R> install.packages("brew")  # For GUI
  R> install.packages('emd',,'http://www.rforge.net/') # For EMD Features
@@ -30,12 +28,15 @@ If the above fails to install EMD, you  can attempt to install it from source us
  R> library("devtools")
  R> install_url("http://www.rforge.net/emd/snapshot/emdist_0.3-1.tar.gz")
 
-3. Install devtools package for R and use it to directly install additional necessary packages
+===Standard citrus installation (No OpenMP Support)===
+Users of XCode 5 must tell R what the new default compiler is. This can be done by specifying the 'CXX' variable in the ~/.R/Makevars file. To tell R to use the default compiler (LLVM3.3) supplied with Xcode, open a terminal and run the command:
+ shell> mkdir ~/.R && echo "CXX=c++ -arch x86_64" >> ~/.R/Makevars
+Now you can start R and use the devtools package to install the citrus package.
  R> install.packages("devtools")
  R> library("devtools")
  R> install_github('Rclusterpp',username='nolanlab')
  R> install_github('citrus',username='nolanlab')
-4. Load the Citrus package
+Now you can load the Citrus package and start the GUI
  R> library("citrus")
-5. Start the citrus GUI
  R> citrus.launchUI()
+Note that the compilers (LLVM+clang) supplied with Xcode5 do not support OpenMP and thus, you will not be able to take advantage of the multithreaded performance of Rclusterpp. To compile Rclusterpp with OpenMP / Multithreading support, see the section below.
