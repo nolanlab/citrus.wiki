@@ -30,7 +30,8 @@ If the above fails to install EMD, you  can attempt to install it from source us
 
 ===Standard citrus installation (No OpenMP Support)===
 Users of XCode 5 must tell R what the new default compiler is. This can be done by specifying the 'CXX' variable in the ~/.R/Makevars file. To tell R to use the default compiler (LLVM3.3) supplied with Xcode, open a terminal and run the command:
- shell> mkdir ~/.R && echo "CXX=c++ -arch x86_64" >> ~/.R/Makevars
+ shell> mkdir ~/.R
+ shell> echo "CXX=c++ -arch x86_64" >> ~/.R/Makevars
 Now you can start R and use the devtools package to install the citrus package.
  R> install.packages("devtools")
  R> library("devtools")
