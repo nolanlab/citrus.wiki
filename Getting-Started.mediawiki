@@ -48,22 +48,23 @@ To enable Citrus (and required package Rclusterpp) to take advantage of OpenMP m
 Download and install [http://www.macports.org MacPorts]<br/><br/>
 Open a terminal and from the command line, install gcc version 4.8:
  shell> sudo port install gcc48
-List available versions of gcc:
- shell> port select --list gcc
-Activate gcc48:
- shell> sudo port select --set gcc mp-gcc48
 Confirm gcc48 is active:
- shell> g++ -v
-Now tell R to use our newly installed version of g++. Open a terminal and run the command:
+ shell> g++-mp-4.8 -v
+Now tell R to use our newly installed version of g++. Open a terminal and use a text editor to create the ~/.R/Makevars file:
  shell> mkdir ~/.R
- shell> echo "CXX=g++-mp-4.8 -arch x86_64" >> ~/.R/Makevars
- shell> echo "SHLIB_OPENMP_CXXFLAGS= -fopenmp" >> ~/.R/Makevars
-Start R and use the devtools package to install citrus and Rclusterpp.
+ shell> nano ~/.R/Makevars
+Add the following lines to the text file:
+ CXX=g++-mp-4.8 -arch x86_64
+ CC=gcc-mp-4.8
+ SHLIB_OPENMP_CXXFLAGS= -fopenmp
+Write changes and exit the editor. If you're using nano, type control-o <enter> and then control-x.
+Start R and recompile the Rclusterpp and its dependancies using the newly installed compiler:
+ R> install.packages("Matrix")
+ R> install.packages(c("Rcpp","RcppEigen","Rclusterpp"),type="source")
+Use the devtools package to install citrus and Rclusterpp.
  R> library("devtools")
- R> install_github('Rclusterpp',username='nolanlab')
  R> install_github('citrus',username='nolanlab')
 Now you can load the Citrus package and start the GUI
  R> library("citrus")
  R> citrus.launchUI()
-To deactivate this version of GCC, comment out the CXX line in your ~/.R/Makevars file and de-activate the g++ MacPorts installation:
- sudo port select --set gcc none
+To deactivate this version of GCC, comment out the lines added to your ~/.R/Makevars file.
