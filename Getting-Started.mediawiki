@@ -57,7 +57,7 @@ Add the following lines to the text file:
  CXX=g++-mp-4.8 -arch x86_64
  CC=gcc-mp-4.8
  SHLIB_OPENMP_CXXFLAGS= -fopenmp
-Write changes and exit the editor. If you're using nano, type control-o <enter> and then control-x.
+Write changes and exit the editor. If you're using nano, type control-o, hit "enter", and then control-x.
 Start R and recompile the Rclusterpp and its dependancies using the newly installed compiler:
  R> install.packages("Matrix")
  R> install.packages(c("Rcpp","RcppEigen","Rclusterpp"),type="source")
@@ -67,4 +67,4 @@ Use the devtools package to install citrus and Rclusterpp.
 Now you can load the Citrus package and start the GUI
  R> library("citrus")
  R> citrus.launchUI()
-To deactivate this version of GCC, comment out the lines added to your ~/.R/Makevars file.
+To tell R to ignore the newly installed version of GCC, comment out the lines added to your ~/.R/Makevars file.
