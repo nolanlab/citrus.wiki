@@ -10,7 +10,7 @@ Citrus is distributed as an R package. A [http://www.rstudio.com/shiny/ shiny]-b
 *** Select the "Downloads" section and then click on the "Components" bar.
 *** Click the "Install" button for the Command Line Tools option.
 *** NOTE: If Command Line Tools are not available in XCode, try running the following command in the terminal: 
- xcode-select --install
+ shell> xcode-select --install
 ==Citrus Package Prerequisites Installation==
 First, start R and install packages required by citrus.
  R> install.packages("glmnet") 
