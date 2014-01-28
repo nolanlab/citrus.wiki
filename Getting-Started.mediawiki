@@ -2,6 +2,8 @@ Citrus is distributed as an R package. A [http://www.rstudio.com/shiny/ shiny]-b
 ==Software Prerequisites==
 * Version 2.15 or later of [http://www.r-project.org/ R]. The 64-bit version of the program is recommended.
 * If installing from source, you'll need a compiler installed. 
+** Linux users will most likely already have a complier installed. 
+** Windows users will need to install the [http://cran.r-project.org/bin/windows/Rtools/ Rtools package].
 ** For Mac OS X, [https://developer.apple.com/xcode/ XCode] should work although there are some incompatibilities between the newly-released Xcode 5 and the pre-compiled version of R 3.0.x supplied by CRAN. In order to use the compiler supplied by any version of XCode, the command line compile tools must also be installed . To install them after installing XCode:
 *** Launch XCode.
 *** Choose "Preferences..." under the "XCode" Menu.
@@ -9,8 +11,6 @@ Citrus is distributed as an R package. A [http://www.rstudio.com/shiny/ shiny]-b
 *** Click the "Install" button for the Command Line Tools option.
 *** NOTE: If Command Line Tools are not available in XCode, try running the following command in the terminal: 
  xcode-select --install
-** Linux users will most likely already have a complier installed. 
-** Windows users will need to install the [http://cran.r-project.org/bin/windows/Rtools/ Rtools package].
 ==Citrus Package Prerequisites Installation==
 First, start R and install packages required by citrus.
  R> install.packages("glmnet") 
