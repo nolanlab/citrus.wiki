@@ -72,3 +72,6 @@ Now you can load the Citrus package and start the GUI
  R> library("citrus")
  R> citrus.launchUI()
 To tell R to ignore the newly installed version of GCC, comment out the lines added to your ~/.R/Makevars file.
+
+= Configuring parameters for analysis = 
+Details on how to configure Citrus for your analysis may be found on the [[Analysis Configuration]] page.
