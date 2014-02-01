@@ -1,0 +1,6 @@
+This page provides details on how to configure Citrus for analyzing your data.
+
+A Citrus analysis generally involves three steps:
+# Cell subsets are identified in all samples using hierarchical clustering. You can think of this step as roughly equivalent to manual gating. You will need to tell Citrus which measured markers are used to differentiate cell types and how many cells to cluster from each sample. Typically these will be cell surface markers (i.e. CD markers). Cells will be grouped into clusters by the clustering algorithm based on the similarity of the specified clustering markers.
+# Properties of every identified cell subset are calculated on a per-sample basis. You will need to tell Citrus which properties to calculate for each cell subset. For example, you may instruct Citrus to calculate the abundance of each cell subset in each patient. 
+# Descriptive properties from all discovered cellular subsets are evaluated for an association with your experimental endpoint of interest. Citrus reports those cellular subsets that are likely to be predictive or correlated with the experimental endpoint. You will need to specify 
