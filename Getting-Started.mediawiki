@@ -1,4 +1,7 @@
 Citrus is distributed as an R package. A [http://www.rstudio.com/shiny/ shiny]-based web GUI  may be used to configure and run Citrus.
+
+See the [[Examples]] page for a walk-through of some example analyses.
+=Installation=
 ==Software Prerequisites==
 * Version 2.15 or later of [http://www.r-project.org/ R]. The 64-bit version of the program is recommended.
 * If installing from source, you'll need a compiler installed. 
