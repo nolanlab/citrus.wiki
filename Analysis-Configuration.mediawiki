@@ -10,11 +10,12 @@ A Citrus analysis generally involves four steps:
 == Preparing data for analysis ==
 # Remove dead cells, doublets, and debris from FCS files prior to analysis.
 # Pre-gate and remove any cells or cell lineages that you are not interested in analyzing (i.e. cells marked by a dump-channel).
-# Place all FCS files that will be analyzed in a single directory. Results will be placed in this directory when the analysis is complete.
+# Place the FCS files (and only those FCS files) that you wish to analyze in a single directory. Results will be placed in this directory when the analysis is complete.
 == Starting a Citrus analysis ==
 Citrus analyses may be run using the Citrus web GUI. After [[Getting-Started|installing Citrus]], start R, load the Citrus R package, and then launch the GUI:
  R> library("citrus")
  R> citrus.launchUI()
+You will be prompted with a file selection box. Navigate to the directory where you have placed your FCS files that you wish to analyze and select a single FCS file from that directory. It does not matter which file you select - this is simply to tell Citrus where the data is stored.
 == Citrus configuration ==
 === Specifying an experimental endpoint ===
 At this time, the Citrus GUI only supports the identification of cell subsets that differ between experimental groups. Regression analysis against continuous or survival endpoints may be performed by directly using the Citrus package in R.
