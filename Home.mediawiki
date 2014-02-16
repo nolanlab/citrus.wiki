@@ -1,5 +1,6 @@
 Useful Pages:
-*[[Getting-Started|Getting Started]]
+*[[Installing Citrus]]
+*[[Getting Started]]
 *[[Examples]]
-*[[UI-Overview|UI Overview]]
+*[[UI Overview]]
 *[[Citrus FAQ]]
