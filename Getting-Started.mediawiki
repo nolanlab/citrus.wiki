@@ -22,3 +22,7 @@ You will be prompted with a file selection box. Navigate to the directory where 
 == Citrus configuration ==
 === Specifying an experimental endpoint ===
 At this time, the Citrus GUI only supports the identification of cell subsets that differ between experimental groups. Regression analysis against continuous or survival endpoints may be performed by directly using the Citrus package in R.
+
+LOTS OF DOCUMENTATION TO BE WRITTEN
+
+
