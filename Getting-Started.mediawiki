@@ -1,4 +1,4 @@
-This page provides details on how to configure Citrus for analyzing your data.
+This page provides details on how to use the GUI to configure Citrus for analyzing your data.
 
 == Overview ==
 A Citrus analysis generally involves four steps:
@@ -21,7 +21,14 @@ Citrus analyses may be run using the Citrus web GUI. After [[Getting-Started|ins
 You will be prompted with a file selection box. Navigate to the directory where you have placed your FCS files that you wish to analyze and select a single FCS file from that directory. It does not matter which file you select - this is simply to tell Citrus where the data is stored.
 == Citrus configuration ==
 === Specifying an experimental endpoint ===
+In this circumstance, we consider the sample group to be our experimental endpoint of interest. In other words, we are interested in finding cell subsets whose behavior is predictive of / different between sample groups. Tell Citrus which samples belong to each group as follows:
+# Specify the number of groups that you want to compare in the "Number of Sample Groups" select box.
+# Assign names to each group in the group text boxes. FCS Files that contain the group name in file name will automatically be assigned to that group. 
+# Assign each file to a group (if files are not automatically assigned). 
+
 At this time, the Citrus GUI only supports the identification of cell subsets that differ between experimental groups. Regression analysis against continuous or survival endpoints may be performed by directly using the Citrus package in R.
+
+
 
 LOTS OF DOCUMENTATION TO BE WRITTEN
 
