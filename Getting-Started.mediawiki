@@ -21,6 +21,8 @@ Citrus analyses may be run using the Citrus web GUI. After [[Getting-Started|ins
 You will be prompted with a file selection box. Navigate to the directory where you have placed your FCS files that you wish to analyze and select a single FCS file from that directory. It does not matter which file you select - this is simply to tell Citrus where the data is stored.
 == Citrus configuration ==
 === Specifying an experimental endpoint ===
+Click on the "Sample Group Setup" tab.
+
 In this circumstance, we consider the sample group to be our experimental endpoint of interest. In other words, we are interested in finding cell subsets whose behavior is predictive of / different between sample groups. Tell Citrus which samples belong to each group as follows:
 # Specify the number of groups that you want to compare in the "Number of Sample Groups" select box.
 # Assign names to each group in the group text boxes. FCS Files that contain the group name in file name will automatically be assigned to that group. 
@@ -28,7 +30,15 @@ In this circumstance, we consider the sample group to be our experimental endpoi
 
 At this time, the Citrus GUI only supports the identification of cell subsets that differ between experimental groups. Regression analysis against continuous or survival endpoints may be performed by directly using the Citrus package in R.
 
+=== Configure Citrus Clustering ===
+Click on the "Clustering Setup" tab.
 
+Citrus uses clustering to identify many cell subsets that may be experimentally informative. In order to ensure that each sample is equally represented in the clustering, Citrus selects an equal number of events from each sample that are combined and clustered together. You must tell Citrus how many cells to select from each file, and the markers that will be used for clustering.
+
+# Enter the number of cells to be selected from each file in the "Events Sampled Per File:" input box. Citrus estimates the total number of cells that will be clustered below (the number of events selected per file x the total number of samples).
+# Check the names of parameters that will be used for clustering. Typically, these are any markers you would normally use for manual gating (i.e. CD Markers). 
+# Select markers that should be transformed before analysis. ''Both clustering and functional markers should be transformed unless you know that your data is already transformed or does not need to be transformed.''
+# Data are transformed using the arcsin transform. You may adjust the transform cofactor in the "Transform Cofactor" box. Typically, 5 is a good value for mass cytometry data and 150 is a good value for fluorescence-based measurements. 
 
 LOTS OF DOCUMENTATION TO BE WRITTEN
 
