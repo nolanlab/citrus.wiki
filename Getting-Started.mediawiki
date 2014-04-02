@@ -52,6 +52,11 @@ Citrus can characterize clusters using a number of metrics. These properties are
 
 Specify the cluster properties that you are interested in examining by checking the appropriate boxes in the the "Calculated Cluster Features" input. If you check the 'Cluster medians' option, you will also need to specify which markers that you wish to calculate medians for. Typically, one would calculate the median level of ''functional markers''. Again, unless data are already transformed or do not need to be transformed, you should specify that functional markers be transformed in the "Clustering Setup" tab.
 
+===Regression Model Selection===
+Click the "Regression Model Configuration" tab.
+
+Citrus can use several statistical models to detect associations between cluster features and experimental endpoints. 
+* SAM
  LOTS OF DOCUMENTATION TO BE WRITTEN
 
 
