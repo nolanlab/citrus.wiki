@@ -55,8 +55,27 @@ Specify the cluster properties that you are interested in examining by checking 
 ===Regression Model Selection===
 Click the "Regression Model Configuration" tab.
 
-Citrus can use several statistical models to detect associations between cluster features and experimental endpoints. 
+Citrus can use several statistical models to detect associations between cluster features and experimental endpoints. The following is a brief description of each model:
 * SAM
+** Identifies features whose mean value differs between groups
+** Works with two or more groups
+** Does not provide a predictive model
+** [http://statweb.stanford.edu/~tibs/SAM/ More information]
+* Nearest Shrunken Centroid (pamr)
+** Identifies features whose values are predictive of sample class
+** Works with two or more groups
+** May be used to predict the class of a new sample
+** [http://statweb.stanford.edu/~tibs/PAM/ More information]
+* L1-Penalized Regression (glmnet)
+** Identifies linear combinations of features that are predictive of sample class (multivariate logistic regression)
+** Works with two groups
+** May be used to predict the class of a new sample
+** [http://statweb.stanford.edu/~tibs/lasso.html More information]
+
+Select one or models to be used to test for differences between groups. Documentation of cross-validation folds to be added.
+
+===Write Citrus Configuration File and Run Citrus===
+
  LOTS OF DOCUMENTATION TO BE WRITTEN
 
 
