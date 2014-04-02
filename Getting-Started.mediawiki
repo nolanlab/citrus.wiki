@@ -35,11 +35,23 @@ Click on the "Clustering Setup" tab.
 
 Citrus uses clustering to identify many cell subsets that may be experimentally informative. In order to ensure that each sample is equally represented in the clustering, Citrus selects an equal number of events from each sample that are combined and clustered together. You must tell Citrus how many cells to select from each file, and the markers that will be used for clustering.
 
-# Enter the number of cells to be selected from each file in the "Events Sampled Per File:" input box. Citrus estimates the total number of cells that will be clustered below (the number of events selected per file x the total number of samples).
+Citrus identifies many clusters during clustering. However, "clusters" containing just one or two cells are likely uninformative. Therefore, a minimum cluster size threshold must be specified that tells Citrus which clusters to keep and which to ignore. This parameter is specified in terms of a percentage of the total number of clustered events. For example, if you cluster 10,000 cells and specify a minimum cluster size of 5 percent, all clusters that contain fewer than 500 events (5% of 10,000) will be ignored by Citrus. Setting this parameter to a smaller number includes smaller, more rare cell subsets but also reduces statistical power to detect associations. 
+
+# Enter the number of cells to be selected from each file in the "Events Sampled Per File:" input box. Citrus estimates the total number of cells that will be clustered below. The number of Clustered Cells = (the number of events selected per file <math>\times</math> the total number of samples).
+# Specify the minimum cluster size percent of interest in the "Minimum Cluster Size" input box. This number is a percent, and values should be between 0 and 100.
 # Check the names of parameters that will be used for clustering. Typically, these are any markers you would normally use for manual gating (i.e. CD Markers). 
 # Select markers that should be transformed before analysis. ''Both clustering and functional markers should be transformed unless you know that your data is already transformed or does not need to be transformed.''
-# Data are transformed using the arcsin transform. You may adjust the transform cofactor in the "Transform Cofactor" box. Typically, 5 is a good value for mass cytometry data and 150 is a good value for fluorescence-based measurements. 
+# Data are transformed using the arcsin hyperbolic transform. You may adjust the transform cofactor in the "Transform Cofactor" box. Typically, 5 is a good value for mass cytometry data and 150 is a good value for fluorescence-based measurements. 
 
-LOTS OF DOCUMENTATION TO BE WRITTEN
+===Characterize Clusters===
+Click on the "Cluster Characterization" tab.
+
+Citrus can characterize clusters using a number of metrics. These properties are calculated on a per-sample basis.
+* Abundance features quantify the proportion of a sample's cells that belong to a cluster (i.e. 20% of a sample's cells are found to cluster x).
+* Median features quantify the median value of a marker in a cluster's cells (i.e. the median level of functional marker y from cells in cluster x).
+
+Specify the cluster properties that you are interested in examining by checking the appropriate boxes in the the "Calculated Cluster Features" input. If you check the 'Cluster medians' option, you will also need to specify which markers that you wish to calculate medians for. Typically, one would calculate the median level of ''functional markers''. Again, unless data are already transformed or do not need to be transformed, you should specify that functional markers be transformed in the "Clustering Setup" tab.
+
+ LOTS OF DOCUMENTATION TO BE WRITTEN
 
 
