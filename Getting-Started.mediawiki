@@ -75,7 +75,6 @@ Citrus can use several statistical models to detect associations between cluster
 Select one or models to be used to test for differences between groups. Documentation of cross-validation folds to be added.
 
 ===Write Citrus Configuration File and Run Citrus===
+Click the "Run!" tab.
 
- LOTS OF DOCUMENTATION TO BE WRITTEN
-
-
+If you want to run Citrus now, select the "Quit GUI and run Citrus in R" option in the Citrus Execution Options tab and click the "Run Citrus" button. Alternatively, you may instead just write the configuration file to the data directory. This may be useful if you have a large analysis that you'd like to run on another computer. 
