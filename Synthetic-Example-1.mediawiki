@@ -34,25 +34,22 @@ This synthetic dataset is distributed with the Citrus source package and can be 
 [[/imgs/example1/groupAssign.png]]
 
 
-5. Click on the "Clustering Setup" tab and next select the "Red" and "Blue" parameters in the Clustering Parameters.
+5. Click on the "Clustering Setup" tab.  The "Red" and "Blue" parameters in this circumstance correspond to our lineage markers. Select them as Clustering Parameters. This data does not need to be transformed so uncheck them from the transform option. We will use the default values of 1,000 cells selected per sample and a minimum cluster size percent of 5%.
 
 [[/imgs/example1/clusteringSetup.png]]
 
 
-6. Click on the "Cluster Characterization tab. In this circumstance, prior knowledge allows us to assume that interesting clusters will be a minimum of 10% of the aggregate data size. Thus, we set the minimum cluster size slider to 10. 
+6. Click on the "Cluster Characterization" tab. In this circumstance, we are interested in looking for changes in cluster abundance. Select "Cluster abundances" as the features that we want Citrus to calculate.
 
 [[/imgs/example1/clusterCharacterization.png]]
 
+7. Click the "Regression Model Configuration" Tab. Here, we'll use the nearest shrunken centroid model to identify features (specifically cluster abundances as per step #6) that differ between our healthy and diseased patients. Check the "pamr" option. At this time, leave the "Cross Validation Folds" value set at 1.
 
-7. Click on the "Run!" tab, select the Radio Button Option "Quit GUI and run Citrus in R" and then check the "Check to run Citrus" checkbox.
+[[/imgs/example1/modelSelection.png]]
+
+8. Click on the "Run!" tab, select the Radio Button Option "Quit GUI and run Citrus in R" and then click the "Run Citrus" button.
 
 [[/imgs/example1/run.png]]
 
 
-At this point, the GUI window should turn grey (you may close this window) and you should see the Citrus analysis running in R. After Citrus finishes running, a citrusOutput directory will be created in the same directory as the source data. Looking at the 1se features and clusters identified by the pamr analysis, we see that the densities of clusters 19994 and 19993 are the best predictors of healthy and diseased samples. 
-
-[[/imgs/example1/pamr_features.png]]
-
-Furthermore, by looking at the densities of clustering markers in clusters 19994 and 19993, we find that they correspond to our two clusters that we know to differ between healthy and diseased patients (R+/B- and R+/B+ respectively).
-
-[[/imgs/example1/pamr_clusters.png]]
+At this point, the GUI window should turn grey (you may close this window) and you should see the Citrus analysis running in R. After Citrus finishes running, a citrusOutput directory will be created in the same directory as the source data. This directory contains visual representations of the clustering hierarchy, estimation of predictive model accuracy (i.e. a measure of predictive the differing features are), the values of the differing features themselves in each group, and several other summary plots. 
