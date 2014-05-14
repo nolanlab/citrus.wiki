@@ -60,7 +60,7 @@ Add the following lines to the text file:
  CXX=g++-mp-4.8 -arch x86_64
  CC=gcc-mp-4.8
  SHLIB_OPENMP_CXXFLAGS= -fopenmp
-Write changes and exit the editor. If you're using nano, type control-o, hit "enter", and then control-x.
+If a line setting the CXX value already exists, replace it with the line above. Write changes and exit the editor. If you're using nano, type control-o, hit "enter", and then control-x.
 
 Start R and recompile the Rclusterpp and its dependancies using the newly installed compiler:
  R> install.packages("Matrix")
