@@ -3,11 +3,11 @@ Citrus is distributed as an R package. A [http://www.rstudio.com/shiny/ shiny]-b
 See the [[Getting Started]] page for details on how to setup your analysis and the [[Examples]] page for an example walk-through using synthetic data.
 =Installation=
 ==Software Prerequisites==
-* Version 2.15 or later of [http://www.r-project.org/ R]. The 64-bit version of the program is recommended.
+* Version 2.15 or later of [http://www.r-project.org/ R]. At this time, [http://cran.r-project.org/bin/macosx/old/R-3.0.3.pkg Version 3.0.3] is recommended, as many required packages are already compiled correctly for this version of R. 
 * You will need to install a platform-specific compiler:
 ** Linux users will most likely already have a complier installed. 
 ** Windows users will need to install the [http://cran.r-project.org/bin/windows/Rtools/ Rtools package].
-** For Mac OS X, [https://developer.apple.com/xcode/downloads/ XCode] should work although there are some incompatibilities between the newly-released Xcode 5 and the pre-compiled version of R 3.0.x supplied by CRAN. In order to use the compiler supplied by any version of XCode, the command line compile tools must also be installed . To install them after installing XCode:
+** For Mac OS X, install [https://developer.apple.com/xcode/downloads/ XCode]. In order to use the compiler supplied by any version of XCode, the command line compile tools must also be installed . To install them after installing XCode:
 *** Launch XCode.
 *** Choose "Preferences..." under the "XCode" Menu.
 *** Select the "Downloads" section and then click on the "Components" bar.
