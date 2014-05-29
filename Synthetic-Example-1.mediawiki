@@ -11,7 +11,7 @@ In turn, diseased patients have high abundances of the Red+/Blue+ population and
 
 We now use Citrus to analyze a cohort of 10 healthy and 10 diseased patients in order to identify both the populations (R+/B- & R+/B+) and behaviors (varying abundances) that differ between the healthy and diseased patients.
 <br/><br/>
-This synthetic dataset is distributed with the Citrus source package and can be found in:
+This synthetic dataset is distributed with the [https://github.com/nolanlab/citrus/archive/master.zip Citrus source package] and can be found in:
  citrus-master/inst/extdata/example1/
 
 ====Analysis Instructions====
