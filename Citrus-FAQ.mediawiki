@@ -1,2 +1,8 @@
+=Performance-Related=
+===Citrus takes a long time to run===
+The clustering component of Citrus is the most computationally/time-intensive component of the analysis. Efforts to decrease analysis time usually will involve speeding up the clustering process. Here are some general thoughts on decreasing runtime: 
+* If you are on a mac, [[Installing-Citrus#Citrus_Installation_using_MacPorts_and_g48_With_OpenMP_Support|compile the Rclusterpp clustering package using multi-threaded support]]. This will enable Citrus to use all available CPU cores when clustering.
+* Cluster fewer cells. The citrus GUI estimates the total number of cells that will be clustered based on the number of events to be selected from each sample. See the [https://github.com/nolanlab/Rclusterpp/wiki/Clustering-Benchmarks-with-Synthetic-Data Rclusterpp benchmark page] for an estimate of clustering runtime. 
+=General Runtime Problems=
 ===Citrus crashes when running on Mac OS X===
 There are known problems when running OpenMP code compiled on Mac OS X using the default g++ 4.2 compiler supplied with XCode. This results in program crashes with the message "Abort Trap: 6". This affects the multithreaded clustering code used by the Rclusterpp package and the multithreaded nearest-neighbor mapping code in the Citrus package. A workaround for this bug is possible by re-compiling the Rclusterpp and Citrus packages using a newer version of g++ (g++ 4.7 or later) that appears to have fixed the problems compiling OpenMP code on Mac OS X. See the section on [[Getting-Started#citrus-installation-using-macports-and-g48-with-openmp-support|installing Citrus and Rclusterpp from source]] for details.
