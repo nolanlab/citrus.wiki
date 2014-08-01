@@ -6,3 +6,15 @@ The clustering component of Citrus is the most computationally/time-intensive co
 =General Runtime Problems=
 ===Citrus crashes when running on Mac OS X===
 There are known problems when running OpenMP code compiled on Mac OS X using the default g++ 4.2 compiler supplied with XCode. This results in program crashes with the message "Abort Trap: 6". This affects the multithreaded clustering code used by the Rclusterpp package and the multithreaded nearest-neighbor mapping code in the Citrus package. A workaround for this bug is possible by re-compiling the Rclusterpp and Citrus packages using a newer version of g++ (g++ 4.7 or later) that appears to have fixed the problems compiling OpenMP code on Mac OS X. See the section on [[Getting-Started#citrus-installation-using-macports-and-g48-with-openmp-support|installing Citrus and Rclusterpp from source]] for details.
+=Exporting Data=
+===How do I export data from specific clusters?===
+This feature available in Citrus version 0.08 or above.
+
+1. Start R and load the citrus package
+ R> library("citrus")
+2. Run the citrus.exportClusterUI() function.
+ R> citrus.exportClusterUI()
+3. When prompted by the file selection dialog, navigate to a citrusOutput directory and select a saved citrus clustering object file. Citrus clustering files are called "citrusClustering.rData".
+4. The R dialog will prompt you to enter a list of cluster IDs. Enter one or more cluster IDs separated by commas. 
+ R> Enter comma-separated list of cluster ids for export: 10001, 10002
+5. A directory called "clusterExportData" will be created in the same directory as the "citrusClustering.rData" file. Exported cluster data will be placed there.  
