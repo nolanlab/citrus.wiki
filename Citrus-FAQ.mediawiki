@@ -23,13 +23,17 @@ This feature available in Citrus version 0.08 or above.
 Start R and load the citrus package. Set the dataDir variable appropriately and run the following commands:
  R> #Specify data path
  R> dataDir="/PATH/TO/FCSFILES"
+ R>
  R> #Get list of files in data directory
  R> fcsFiles = list.files(dataDir,pattern=".FCS",ignore.case = T)
+ R>
  R> #Read parameters in each file
  R> fileParameters = lapply(fcsFiles,citrus.getFileParameters,dataDir)
  R> names(fileParameters)=fcsFiles
+ R>
  R> #Print file parameters
  R> fileParameters 
+ R>
  R> #Count the number of parameters in each file
  R> sapply(fileColumns,length)
 This will load the names of all parameters into the fileParameters variable. Count the number of parameters in each file to confirm they're all of the same length. 
