@@ -19,7 +19,7 @@ This feature available in Citrus version 0.08 or above.
  R> Enter comma-separated list of cluster ids for export: 10001, 10002
 5. A directory called "clusterExportData" will be created in the same directory as the "citrusClustering.rData" file. Exported cluster data will be placed there.
 =Data Preparation=
-===How do I know if my FCS files are measured using the same parameters?===
+===How do I tell if the same parameters are measured in all my FCS files?===
 Start R and load the citrus package. Set the dataDir variable appropriately and run the following commands:
  R> #Specify data path
  R> dataDir="/PATH/TO/FCSFILES"
