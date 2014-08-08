@@ -8,7 +8,7 @@ A Citrus analysis generally involves four steps:
 # Descriptive properties from all discovered cellular subsets are evaluated for an association with your experimental endpoint of interest. Citrus reports those cellular subsets that are likely to be predictive or correlated with the experimental endpoint. You will need to specify which statistical model to use to detect an association with an experimental endpoint.
 == Data Requirements ==
 * Parameters must be measured on the same channels in each file.
-* The same parameters must be measured in ''all'' FCS files (no extras or missing parameters in any FCS file). If you are unsure if this is true, follow the directions [[Citrus-FAQ#How_do_I_tell_if_the_same_parameters_are_measured_in_all_my_FCS_files|here]].
+* The same parameters must be measured in ''all'' FCS files (no extras or missing parameters in any FCS file). If you are unsure if this is true, follow the directions [[Citrus-FAQ#How_do_I_tell_if_the_same_parameters_are_measured_in_all_my_FCS_files|here]]. If you need to modify or remove parameters, the [cytofCore https://github.com/nolanlab/cytofCore#Editing_the_Panel_of_a_set_of_FCS_Files] may be helpful.
 * Measured parameters and channels must appear in the same order in each FCS file. 
 * ''Raw'' FCS file data must be compensated (fluorescence) or not need compensation (mass cytometry). Citrus does ''not'' apply compensation matrices stored in FCS files to FCS data. 
 == Preparing data for analysis ==
