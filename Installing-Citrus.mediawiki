@@ -20,7 +20,7 @@ First, start R and install packages required by citrus.
  R> install.packages("pamr") 
  R> install.packages("ggplot2")
  R> install.packages("survival")
- R> install.pacakges("Rclusterpp")
+ R> install.packages("Rclusterpp")
  R> source("http://bioconductor.org/biocLite.R")
  R> biocLite("flowCore")
  R> biocLite("impute")
