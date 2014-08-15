@@ -20,22 +20,9 @@ This feature available in Citrus version 0.08 or above.
 5. A directory called "clusterExportData" will be created in the same directory as the "citrusClustering.rData" file. Exported cluster data will be placed there.
 =Data Preparation=
 ===How do I tell if the same parameters are measured in all my FCS files?===
-Start R and load the citrus package. Set the dataDir variable appropriately and run the following commands:
- R> #Specify data path
- R> dataDir="/PATH/TO/FCSFILES"
- R>
- R> #Get list of files in data directory
- R> fcsFiles = list.files(dataDir,pattern=".FCS",ignore.case = T)
- R>
- R> #Read parameters in each file
- R> fileParameters = lapply(fcsFiles,citrus.getFileParameters,dataDir)
- R> names(fileParameters)=fcsFiles
- R>
- R> #Print file parameters
- R> fileParameters 
- R>
- R> #Count the number of parameters in each file
- R> sapply(fileParameters,length)
-This will load the names of all parameters into the fileParameters variable. Count the number of parameters in each file to confirm they're all of the same length. 
+Start R, load the citrus package, and run the following function:
+ library("citrus")
+ citrus.checkFileParameterConsistencyUI()
+You will be prompted to select a single file. Select a single FCS file from the directory where all FCS files reside. Citrus will then check to see if all directory files have consistent parameter counts and names between FCS files. 
 
 If you need to remove parameters from an FCS file, the [https://github.com/nolanlab/cytofCore#Editing_the_Panel_of_a_set_of_FCS_Files cytofCore] package may be helpful.
