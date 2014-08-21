@@ -28,11 +28,6 @@ First, start R and install packages required by citrus.
 You may also install optional packages that enable additional features or the web gui.
  R> install.packages("shiny") # For GUI
  R> install.packages("brew")  # For GUI
- R> install.packages('emd',,'http://www.rforge.net/') # For EMD Features
-If the above fails to install EMD, you  can attempt to install it from source using the devtools package: 
- R> install.packages("devtools")
- R> library("devtools")
- R> install_url("http://www.rforge.net/emd/snapshot/emdist_0.3-1.tar.gz")
 
 ===Standard citrus installation (No OpenMP Support)===
 Users of XCode 5 must tell R what the new default compiler is. This can be done by specifying the 'CXX' variable in the ~/.R/Makevars file. To tell R to use the default compiler (LLVM3.3) supplied with Xcode, open a terminal and run the command:
