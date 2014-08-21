@@ -1,5 +1,6 @@
 Useful Pages:
 *[[Installing Citrus]]
 *[[Getting Started]]
+*[[Interpreting-Citrus-Output]]
 *[[Examples]]
 *[[Citrus FAQ]]
