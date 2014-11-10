@@ -60,5 +60,7 @@ The predictive models employed by Citrus identify cluster properties that are th
 ;Assessing Model Significance:
 : The user must decide if the predictive accuracy of the model is acceptable. For example, cross validation may suggest that the cluster properties identified by Citrus can predict an the experimental class of a sample 75% of the time. In some situations this may be acceptable but not for others. If the model meets required accuracy levels, the user should further examine the predictive cluster properties identified by Citrus and the phenotype of each predictive cluster. Otherwise, all other analysis output should be ignored. 
 ==Correlative Models==
+;Assessing Model Significance: 
+: ''To Do''
 =Interpreting clustering hierarchy=
 ''To be written.''
