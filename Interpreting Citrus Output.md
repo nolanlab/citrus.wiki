@@ -1,4 +1,4 @@
-This page describes how to interpret output from a Citrus analysis. At the moment, it is only partially complete. 
+_This page describes how to interpret output from a Citrus analysis. Please note that at this time, this document is a work in progress._
 
 #Overview
 The following describes a typical Citrus analysis: 
@@ -58,15 +58,28 @@ Navigate to a model result directory. Within a mode result directory you will fi
 </dl>
 
 #Determining model significance
-_This section a work in progress_
-
 Citrus uses two types of models, [predictive](Getting-Started#predictive-models) and [correlative](Getting-Started#correlative-models), to detect associations between cluster properties and experimental endpoints. Assessment of model significance is different for these two model types. 
 ##Predictive Models
 The predictive models employed by Citrus identify cluster properties that are the best predictors of the experimental endpoint. In practice, Citrus creates a series of predictive models, each having a varying number of cluster properties, and then uses cross validation to assess the predictive accuracy of each model. The output of this process is a plot that shows the estimated error rate of each model as determined by cross validation. This plot is found in the file **ModelErrorRate.pdf**.
 ####Interpreting Model Error Rate Plots
+The following is an example of a model error rate plot.
 [[/imgs/result_interpretation/ModelErrorRateExample.png]]
-##Assessing Model Significance
-The user should look at the estimated model decide if any of the predictive models constructed by Citrus meet minimum accuracy requirements. For example, cross validation may suggest that a the cv.1se model model can predict the experimental class of a sample 75% of the time. This accuracy may be acceptable but in some situations but not in others. If the model does indeed meet necessary accuracy levels, the user should further examine the predictive cluster properties identified by Citrus and the phenotype of each predictive cluster. Otherwise, all other analysis output should be ignored. 
+The red dots/line show the estimated model error rate for predictive models created at different regularization thresholds. Model estimated error rates go from 0% (perfect predictive power) to 100%. The dotted red vertical lines extending from each red dot indicate the standard error of the estimated error rates. The blue line indicates the estimated feature false discovery rate (from 0 to 100%) for each model. Models containing fewer cluster properties are found on the left side of the plot while models with more are on the right.
+
+Citrus reports features for several pre-selecte models based on error and false discovery rates.
+<dl>
+<dt>Minimum Error Rate Model</dt>
+<dd>Labeled as <b>cv.min</b> and marked with a solid green dot. This is the simplest model having the lowest estimated error rate. 
+<dt>1-Standard Error Rate Model</dt>
+<dd>Labeled as <b>cv.1se</b> and marked with a crossed green diamond. This is the simplest model having an error rate within 1 standard error of the minimum. <i>If the <b>cv.1se</b> model is the null model (i.e. contains 0 features), it is unlikely that cluster properties calculated by Citrus explain any variance in the experimental endpoint.</i></dd>
+<dt>FDR-Constrained Model</dt>
+<dd>Labeled as <b>cv.fdr.constrained</b> and marked with a yellow triangle. This is the model that contains the most number of features while maintaining an estimated feature false discovery rate of &lt; 1%. </dd>
+</dl>
+
+####Assessing Model Significance
+The user should look at the estimated model error rates and decide if any of the predictive models constructed by Citrus meet minimum accuracy requirements. For example, cross validation may suggest that a the **cv.1se** model can correctly predict the experimental class of a sample 75% of the time. This accuracy may be acceptable in some situations but not in others. If the model does indeed meet necessary accuracy levels, the user should further examine the predictive cluster properties identified by Citrus and the phenotype of each predictive cluster. Otherwise, all other analysis output should be ignored. 
+####Other Considerations
+_To Do_
 ##Correlative Models
 _To Do_
 #Interpreting clustering hierarchy
