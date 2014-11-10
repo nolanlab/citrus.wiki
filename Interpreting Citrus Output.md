@@ -63,8 +63,8 @@ _This section a work in progress_
 Citrus uses two types of models, [predictive](Getting-Started#predictive-models) and [correlative](Getting-Started#correlative-models), to detect associations between cluster properties and experimental endpoints. Assessment of model significance is different for these two model types. 
 ##Predictive Models
 The predictive models employed by Citrus identify cluster properties that are the best predictors of the experimental endpoint. In practice, Citrus creates a series of predictive models, each having a varying number of cluster properties, and then uses cross validation to assess the predictive accuracy of each model. The output of this process is a plot that shows the estimated error rate of each model as determined by cross validation. This plot is found in the file **ModelErrorRate.pdf**.
-###Interpreting Model Error Rate Plots
-
+####Interpreting Model Error Rate Plots
+![](/imgs/result_interpretation/ModelErrorRateExample.png)
 ##Assessing Model Significance
 The user should look at the estimated model decide if any of the predictive models constructed by Citrus meet minimum accuracy requirements. For example, cross validation may suggest that a the cv.1se model model can predict the experimental class of a sample 75% of the time. This accuracy may be acceptable but in some situations but not in others. If the model does indeed meet necessary accuracy levels, the user should further examine the predictive cluster properties identified by Citrus and the phenotype of each predictive cluster. Otherwise, all other analysis output should be ignored. 
 ##Correlative Models
