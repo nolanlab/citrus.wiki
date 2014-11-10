@@ -52,6 +52,10 @@ Navigate to a model result directory. Within a mode result directory you will fi
 : Used to determine the accuracy of the constructed model. For predictive models only (PAMR and GLMNET). See discussion of determining model significance for further details. 
 
 =Determining model significance=
-''To be written.''
+''This section a work in progress''
+
+Citrus uses two types of models, [[Getting-Started#predictive-models|predictive]] and [[Getting-Started#correlative-models|correlative]], to detect associations between cluster properties and experimental endpoints. Assessment of model significance is different for these two model types. 
+==Predictive Models==
+==Correlative Models==
 =Interpreting clustering hierarchy=
 ''To be written.''
