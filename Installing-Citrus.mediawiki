@@ -36,7 +36,7 @@ Users of XCode 5 must tell R what the new default compiler is. This can be done 
 Next, start R and use the devtools package to install the citrus package.
  R> install.packages("devtools")
  R> library("devtools")
- R> install_github('citrus',username='nolanlab')
+ R> install_github('nolanlab/citrus')
 Now you can load the Citrus package and start the GUI
  R> library("citrus")
  R> citrus.launchUI()
@@ -62,7 +62,7 @@ Start R and recompile the Rclusterpp and its dependancies using the newly instal
  R> install.packages(c("Rcpp","RcppEigen","Rclusterpp"),type="source")
 Use the devtools package to install citrus.
  R> library("devtools")
- R> install_github('citrus',username='nolanlab')
+ R> install_github('nolanlab/citrus')
 Now you can load the Citrus package and start the GUI
  R> library("citrus")
  R> citrus.launchUI()
