@@ -41,7 +41,7 @@ Now you can load the Citrus package and start the GUI
  R> library("citrus")
  R> citrus.launchUI()
 Note that the compilers (LLVM+clang) supplied with Xcode5 do not support OpenMP and thus, you will not be able to take advantage of the multithreaded performance of Rclusterpp. To compile Rclusterpp with OpenMP / Multithreading support, see the section below.
-===Citrus Installation using MacPorts and g++4.8 (With OpenMP Support)===
+===Citrus Installation on Mac OS X using MacPorts and g++4.8 (With OpenMP Support)===
 To enable Citrus (and required package Rclusterpp) to take advantage of OpenMP multithreaded support, we must first install a compiler that supports OpenMP. To do this:<br/><br/>
 Download and install [http://www.macports.org MacPorts]<br/><br/>
 Open a terminal and from the command line, install gcc version 4.8:
