@@ -52,7 +52,7 @@ Navigate to a model result directory. Within a mode result directory you will fi
 <dt>features-{threshold}.csv</dt>
 <dd>Raw values of stratifying features at specified significance threshold.</dd>
 <dt>featurePlots-{thresholds.pdf}</dt>
-<dd>Shows the the location and relatedness of stratifying clusters in the clustering hierarchy.</dd>
+<dd>Shows the the location and relatedness of identified stratifying clusters in the clustering hierarchy. There will be a separate plot for each tested feature.<dd>
 <dt>ModelErrorRate.pdf</dt>
 <dd>Used to determine the accuracy of the constructed model. For predictive models only (PAMR and GLMNET). See discussion of determining model significance for further details.</dd>
 </dl>
