@@ -5,8 +5,8 @@ The clustering component of Citrus is the most computationally/time-intensive co
 * Cluster fewer cells. The citrus GUI estimates the total number of cells that will be clustered based on the number of events to be selected from each sample. See the [https://github.com/nolanlab/Rclusterpp/wiki/Clustering-Benchmarks-with-Synthetic-Data Rclusterpp benchmark page] for an estimate of clustering runtime. 
 ===Citrus crashes when running on Mac OS X===
 There are known problems when running Rclusterpp code compiled on Mac OS X using the default compilers supplied with XCode. This results in program crashes with the message "Abort Trap" or "Segfault". This affects the multithreaded clustering code used by the Rclusterpp package and the multithreaded nearest-neighbor mapping code in the Citrus package. A workaround for this bug is possible by re-compiling the Rclusterpp and Citrus packages using a newer version of g++ (g++ 4.8 or later) that appears to have fixed the problems compiling OpenMP code on Mac OS X. See the section on [[Installing-Citrus#Citrus_Installation_using_MacPorts_and_g48_With_OpenMP_Support|installing Citrus and Rclusterpp from source]] for details.
-===Citrus fails when reading FCS files exported by FloJo===
-FCS files exported from FloJo X are missing required keywords in them and are not readable by the flowCore library. Usually, this manifests itself with the following error:
+===Citrus fails when reading FCS files exported by FlowJo===
+FCS files exported from FlowJo X are missing required keywords in them and are not readable by the flowCore library. Usually, this manifests itself with the following error:
 ```
 Error in value[[3L]](cond) : 
   Unexpected Error: Error in value[[3L]](cond): Parameter(s) $BEGINDATA not contained in ‘x'
@@ -17,7 +17,7 @@ Until this error is fixed, the folks at RGLab have a patched version of flowCore
 R> library("devtools")
 R> install_github("RGLab/flowCore",dependencies=NA)
 ```
-It is likely that there are other modifications to this distribution of flowCore that I am unaware of so please use at your own risk. It would be preferable to have the FloJo FCS export function fixed. 
+It is likely that there are other modifications to this distribution of flowCore that I am unaware of so please use at your own risk. It would be preferable to have the FlowJo FCS export function fixed. 
 
 =Exporting Data=
 ===How do I export data from specific clusters?===
