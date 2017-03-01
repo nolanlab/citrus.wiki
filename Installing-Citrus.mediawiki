@@ -20,7 +20,6 @@ First, start R and install packages required by citrus.
  R> install.packages("pamr") 
  R> install.packages("ggplot2")
  R> install.packages("survival")
- R> install.packages("Rclusterpp")
  R> source("http://bioconductor.org/biocLite.R")
  R> biocLite("flowCore")
  R> biocLite("impute")
@@ -36,6 +35,7 @@ Users of XCode 5 must tell R what the new default compiler is. This can be done 
 Next, start R and use the devtools package to install the citrus package.
  R> install.packages("devtools")
  R> library("devtools")
+ R> install.packages("Rclusterpp")
  R> install_github('nolanlab/citrus')
 Now you can load the Citrus package and start the GUI
  R> library("citrus")
