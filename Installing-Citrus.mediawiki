@@ -56,9 +56,10 @@ If a line setting the CXX value already exists, replace it with the line above. 
 
 Start R and recompile the Rclusterpp and its dependancies using the newly installed compiler:
  R> install.packages("Matrix")
- R> install.packages(c("Rcpp","RcppEigen","Rclusterpp"),type="source")
+ R> install.packages(c("Rcpp","RcppEigen"),type="source")
 Use the devtools package to install citrus.
  R> library("devtools")
+ R> install_github('nolanlab/Rclusterpp')
  R> install_github('nolanlab/citrus')
 Now you can load the Citrus package and start the GUI
  R> library("citrus")
