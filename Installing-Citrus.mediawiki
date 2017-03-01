@@ -29,13 +29,10 @@ You may also install optional packages that enable additional features or the we
  R> install.packages("brew")  # For GUI
 
 ===Standard citrus installation (No OpenMP Support)===
-Users of XCode 5 must tell R what the new default compiler is. This can be done by specifying the 'CXX' variable in the ~/.R/Makevars file. To tell R to use the default compiler (LLVM3.3) supplied with Xcode, open a terminal and run the command:
- shell> mkdir ~/.R
- shell> echo "CXX=c++ -arch x86_64" >> ~/.R/Makevars
-Next, start R and use the devtools package to install the citrus package.
+Start R and use the devtools package to install the citrus package.
  R> install.packages("devtools")
  R> library("devtools")
- R> install.packages("Rclusterpp")
+ R> install_github("nolanlab/Rclusterpp")
  R> install_github('nolanlab/citrus')
 Now you can load the Citrus package and start the GUI
  R> library("citrus")
